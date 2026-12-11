@@ -223,7 +223,7 @@
               - to:
                   - email: "sriselvakumar2019@gmail.com"
             from:
-              email: "sriselva189@gmail.com"
+              email: "sendgrid1892@gmail.com"
             subject: "Pre-Patch Report - {{ inventory_hostname }} - {{ ansible_date_time.date }}"
             content:
               - type: "text/html"
@@ -520,7 +520,7 @@
               - to:
                   - email: "sriselvakumar2019@gmail.com"
             from:
-              email: "sriselva189@gmail.com"
+              email: "sendgrid1892@gmail.com"
             subject: "Post-Patch Report - {{ inventory_hostname }} - {{ ansible_date_time.date }}"
             content:
               - type: "text/html"
